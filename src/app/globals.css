@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+/* ─── MONARCH — Global Design Engine ─────────────────────────────── */
+@theme {
+  --color-luxury-cream: #fcfbf9;
+  --color-luxury-greige: #f3efe9;
+  --color-luxury-sand: #e7e0d5;
+  --color-luxury-obsidian: #111111;
+  --color-luxury-gold: #c5a880;
+  --color-luxury-smoke: #7a7266;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+
+  --ease-luxury-glide: cubic-bezier(0.25, 1, 0.5, 1);
+  --tracking-ultra-wide: 0.35em;
+
+  --animate-marquee: marquee 44s linear infinite;
+  --animate-scroll-hint: scroll-hint 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes scroll-hint {
+    0% {
+      transform: translateY(-110%);
+    }
+    55% {
+      transform: translateY(0);
+    }
+    100% {
+      transform: translateY(110%);
+    }
+  }
+}
+
+/* ─── The Global Typography Matrix ───────────────────────────────── */
+html {
+  background-color: #fcfbf9;
+  color: #111111;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+.heading-serif {
+  font-family: var(--font-serif);
+  font-weight: 300;
+}
+
+::selection {
+  background: #c5a880;
+  color: #111111;
+}
+
+/* ─── Elite Micro-interactions & Gallery Utilities ───────────────── */
+.img-zoom-container {
+  overflow: hidden;
+}
+.img-zoom-container img,
+.img-zoom-container [data-zoom] {
+  transition: transform 1.4s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+.img-zoom-container:hover img,
+.img-zoom-container:hover [data-zoom] {
+  transform: scale(1.045);
+}
+
+.luxury-blur-entrance {
+  backdrop-filter: blur(14px) saturate(1.1);
+  background-color: rgba(252, 251, 249, 0.85);
+}
+
+.link-underline {
+  position: relative;
+}
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  height: 1px;
+  width: 100%;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.link-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ─── Minimal Drag Scrollbar ─────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #fcfbf9;
+}
+::-webkit-scrollbar-thumb {
+  background: #e5e0d8;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a880;
+}
+
+/* Lenis compat */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}

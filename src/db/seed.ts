@@ -14,7 +14,7 @@ async function seed() {
         tagline: "Le Vestiaire Femme",
         description:
           "Sculpted silhouettes in double-faced cashmere and fluid silk — a wardrobe composed like an architecture of light.",
-        image: "/images/product-women-coat.jpg",
+        image: "/images/product-women-coat.webp",
       },
       {
         name: "Men",
@@ -23,7 +23,7 @@ async function seed() {
         tagline: "Le Vestiaire Homme",
         description:
           "Precise tailoring and quiet knits, cut in Biella cloth and finished entirely by hand in our ateliers.",
-        image: "/images/product-men-overcoat.jpg",
+        image: "/images/product-men-overcoat.webp",
       },
       {
         name: "Leather Goods",
@@ -32,7 +32,7 @@ async function seed() {
         tagline: "La Maroquinerie",
         description:
           "Full-grain calfskin, saddle-stitched over nine hours by a single artisan. Objects built to be inherited.",
-        image: "/images/product-bag-sovereign.jpg",
+        image: "/images/product-bag-sovereign.webp",
       },
       {
         name: "High Jewelry",
@@ -41,7 +41,7 @@ async function seed() {
         tagline: "La Haute Joaillerie",
         description:
           "18-karat gold, hand-set diamonds and mechanical calibres — heirlooms measured in generations, not seasons.",
-        image: "/images/product-necklace.jpg",
+        image: "/images/product-necklace.webp",
       },
       {
         name: "Fragrance",
@@ -50,7 +50,7 @@ async function seed() {
         tagline: "Les Parfums",
         description:
           "Composed in Grasse from rare absolutes. An invisible signature, bottled in hand-faceted glass.",
-        image: "/images/product-fragrance.jpg",
+        image: "/images/product-fragrance.webp",
       },
     ])
     .onConflictDoNothing({ target: categories.slug })
@@ -81,7 +81,7 @@ async function seed() {
           "Sand-washed silk twill lining",
           "Made in Italy — Atelier N°4",
         ],
-        image: "/images/product-women-coat.jpg",
+        image: "/images/product-women-coat.webp",
         featured: true,
       },
       {
@@ -98,7 +98,7 @@ async function seed() {
           "French seams throughout",
           "Dry clean only",
         ],
-        image: "/images/product-women-blouse.jpg",
+        image: "/images/product-women-blouse.webp",
         featured: false,
       },
       {
@@ -115,7 +115,7 @@ async function seed() {
           "Cupro-lined sleeves",
           "Made in Italy — Atelier N°2",
         ],
-        image: "/images/product-men-overcoat.jpg",
+        image: "/images/product-men-overcoat.webp",
         featured: true,
       },
       {
@@ -132,7 +132,7 @@ async function seed() {
           "Ribbed collar, cuffs and hem",
           "Knitted in Scotland",
         ],
-        image: "/images/product-men-knit.jpg",
+        image: "/images/product-men-knit.webp",
         featured: false,
       },
       {
@@ -149,7 +149,7 @@ async function seed() {
           "Protective base studs",
           "Numbered and signed by the artisan",
         ],
-        image: "/images/product-bag-sovereign.jpg",
+        image: "/images/product-bag-sovereign.webp",
         featured: true,
       },
       {
@@ -166,7 +166,7 @@ async function seed() {
           "Removable leather pouch",
           "Develops a rich patina over time",
         ],
-        image: "/images/product-bag-voyager.jpg",
+        image: "/images/product-bag-voyager.webp",
         featured: false,
       },
       {
@@ -183,7 +183,7 @@ async function seed() {
           "Cognac alligator strap, gold pin buckle",
           "Five-year international warranty",
         ],
-        image: "/images/product-watch.jpg",
+        image: "/images/product-watch.webp",
         featured: true,
       },
       {
@@ -200,7 +200,7 @@ async function seed() {
           "Certified stone with dossier",
           "Presented in the signature lacquered coffret",
         ],
-        image: "/images/product-necklace.jpg",
+        image: "/images/product-necklace.webp",
         featured: false,
       },
       {
@@ -217,7 +217,7 @@ async function seed() {
           "Hand-faceted glass flacon",
           "Refillable for life at any boutique",
         ],
-        image: "/images/product-fragrance.jpg",
+        image: "/images/product-fragrance.webp",
         featured: true,
       },
     ])

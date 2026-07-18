@@ -1,0 +1,4 @@
+{"timestamp":"00:00:02.099","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:10.662","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:11.592","source":"Server","level":"ERROR","message":"⨯ \"The requested resource isn't a valid image for\" \"/images/product-men-overcoat.jpg\" \"received\" null"}
+{"timestamp":"00:00:11.593","source":"Server","level":"ERROR","message":"⨯ \"The requested resource isn't a valid image for\" \"/images/product-women-coat.jpg\" \"received\" null"}

@@ -1,6 +1,6 @@
+import "dotenv/config";
 import { db, pool } from "./index";
 import { categories, products } from "./schema";
-
 async function seed() {
   console.log("Seeding MONARCH maison…");
 
